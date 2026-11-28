@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .serif { font-family: "Liberation Serif", "DejaVu Serif", serif; }
+      .sans { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; }
+      .masthead { font-size: 76px; font-weight: bold; fill: #1a1a1a; letter-spacing: 2px; }
+      .tagline { font-size: 15px; font-weight: bold; fill: #1a1a1a; letter-spacing: 3px; }
+      .datebar { font-size: 42px; font-weight: bold; fill: #f7f2e7; letter-spacing: 3px; }
+      .kicker { font-size: 15px; font-weight: bold; fill: #a63a1e; letter-spacing: 2px; }
+      .leadhead { font-size: 42px; font-weight: bold; fill: #1a1a1a; }
+      .leaddeck { font-size: 17px; fill: #33302a; }
+      .storyhead { font-size: 22px; font-weight: bold; fill: #1a1a1a; }
+      .storyhead2 { font-size: 23px; font-weight: bold; fill: #1a1a1a; }
+      .deck { font-size: 14.5px; fill: #33302a; }
+      .deck2 { font-size: 15px; fill: #33302a; }
+      .alsohead { font-size: 16px; font-weight: bold; fill: #1a1a1a; letter-spacing: 2px; }
+      .alsoitem { font-size: 15px; fill: #33302a; }
+      .stamp { font-size: 22px; font-weight: bold; fill: #a63a1e; letter-spacing: 3px; }
+    </style>
+  </defs>
+
+  <!-- paper -->
+  <rect x="0" y="0" width="1024" height="1024" fill="#f7f2e7"/>
+
+  <!-- masthead -->
+  <text x="512" y="84" text-anchor="middle" class="serif masthead">THE DAILY ORBIT</text>
+  <line x1="34" y1="100" x2="990" y2="100" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="34" y="124" class="sans tagline">WORLD NEWS IN ONE PAGE —</text>
+  <text x="990" y="124" text-anchor="end" class="sans tagline">ONE DAY · ONE PAGE</text>
+  <line x1="34" y1="134" x2="990" y2="134" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- date bar -->
+  <rect x="34" y="144" width="956" height="60" fill="#1a1a1a"/>
+  <text x="512" y="185" text-anchor="middle" class="serif datebar">FRIDAY · 27 NOVEMBER 2026</text>
+
+  <!-- lead label -->
+  <text x="34" y="228" class="sans kicker">LEAD STORY — BRUSSELS</text>
+
+  <!-- lead illustration: EU summit, Brussels -->
+  <g>
+    <rect x="34" y="238" width="956" height="186" fill="#cfe0ea"/>
+    <!-- sun -->
+    <circle cx="908" cy="282" r="26" fill="#e8c25a"/>
+    <!-- distant skyline -->
+    <rect x="60" y="330" width="70" height="94" fill="#a9bcc9"/>
+    <rect x="140" y="306" width="56" height="118" fill="#9fb3c2"/>
+    <rect x="820" y="318" width="64" height="106" fill="#a9bcc9"/>
+    <rect x="894" y="340" width="70" height="84" fill="#9fb3c2"/>
+    <!-- Berlaymont-style building -->
+    <path d="M 250 424 L 250 320 Q 250 296 274 296 L 560 296 Q 584 296 584 320 L 584 424 Z" fill="#7d94a8"/>
+    <g fill="#dfe9ef">
+      <rect x="268" y="312" width="298" height="10"/>
+      <rect x="268" y="332" width="298" height="10"/>
+      <rect x="268" y="352" width="298" height="10"/>
+      <rect x="268" y="372" width="298" height="10"/>
+      <rect x="268" y="392" width="298" height="10"/>
+    </g>
+    <rect x="400" y="412" width="34" height="12" fill="#5b7185"/>
+    <!-- flag poles with EU flags -->
+    <g stroke="#5b7185" stroke-width="3">
+      <line x1="620" y1="424" x2="620" y2="330"/>
+      <line x1="660" y1="424" x2="660" y2="330"/>
+      <line x1="700" y1="424" x2="700" y2="330"/>
+      <line x1="740" y1="424" x2="740" y2="330"/>
+    </g>
+    <g fill="#2f4a7a">
+      <rect x="620" y="330" width="34" height="22"/>
+      <rect x="660" y="330" width="34" height="22"/>
+      <rect x="700" y="330" width="34" height="22"/>
+      <rect x="740" y="330" width="34" height="22"/>
+    </g>
+    <g fill="#e8c25a">
+      <circle cx="637" cy="341" r="2.5"/><circle cx="677" cy="341" r="2.5"/>
+      <circle cx="717" cy="341" r="2.5"/><circle cx="757" cy="341" r="2.5"/>
+    </g>
+    <!-- circle of stars emblem -->
+    <g fill="#e8c25a">
+      <circle cx="177" cy="305" r="4"/><circle cx="171" cy="284" r="4"/>
+      <circle cx="156" cy="268" r="4"/><circle cx="134" cy="262" r="4"/>
+      <circle cx="113" cy="268" r="4"/><circle cx="97" cy="284" r="4"/>
+      <circle cx="91" cy="305" r="4"/><circle cx="97" cy="327" r="4"/>
+      <circle cx="113" cy="342" r="4"/><circle cx="134" cy="348" r="4"/>
+      <circle cx="156" cy="342" r="4"/><circle cx="171" cy="327" r="4"/>
+    </g>
+    <circle cx="134" cy="305" r="52" fill="none" stroke="#2f4a7a" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+    <!-- ground -->
+    <rect x="34" y="424" width="956" height="0" fill="#d8c9a8"/>
+    <!-- NO DEAL stamp -->
+    <g transform="rotate(-8 880 380)">
+      <rect x="812" y="360" width="132" height="40" fill="none" stroke="#a63a1e" stroke-width="3"/>
+      <text x="878" y="388" text-anchor="middle" class="sans stamp">NO DEAL</text>
+    </g>
+  </g>
+
+  <!-- lead headline + deck -->
+  <text x="34" y="466" class="serif leadhead">EU Summit Ends With No Deal</text>
+  <text x="34" y="510" class="serif leadhead">on Budget or Ukraine Loan</text>
+  <text x="34" y="538" class="sans leaddeck">24 of 27 states back a €45bn loan for Kyiv, but leaders leave Brussels</text>
+  <text x="34" y="560" class="sans leaddeck">with nothing agreed; talks resume in December.</text>
+  <line x1="34" y1="576" x2="990" y2="576" stroke="#1a1a1a" stroke-width="2"/>
+
+  <!-- row 1: three stories -->
+  <!-- story 1: Pacific Archer -->
+  <text x="34" y="598" class="sans kicker">GULF OF OMAN</text>
+  <g>
+    <path d="M 40 640 L 96 640 L 88 662 L 48 662 Z" fill="#2f4a7a"/>
+    <rect x="52" y="622" width="14" height="18" fill="#a63a1e"/>
+    <rect x="70" y="622" width="14" height="18" fill="#e8c25a"/>
+    <rect x="64" y="606" width="4" height="16" fill="#1a1a1a"/>
+    <path d="M 34 668 Q 44 662 54 668 T 74 668 T 94 668" fill="none" stroke="#2f4a7a" stroke-width="2.5"/>
+    <path d="M 34 678 Q 44 672 54 678 T 74 678 T 94 678" fill="none" stroke="#2f4a7a" stroke-width="2.5"/>
+  </g>
+  <text x="106" y="626" class="serif storyhead">US Disables Ship</text>
+  <text x="106" y="652" class="serif storyhead">Trying to Run</text>
+  <text x="106" y="678" class="serif storyhead">Iran Blockade</text>
+  <text x="34" y="704" class="sans deck">US aircraft disable the Palau-flagged</text>
+  <text x="34" y="726" class="sans deck">Pacific Archer in the Gulf of Oman;</text>
+  <text x="34" y="748" class="sans deck">its crew is unharmed.</text>
+
+  <!-- story 2: Ukraine drones -->
+  <text x="360" y="598" class="sans kicker">UKRAINE WAR</text>
+  <g>
+    <ellipse cx="372" cy="636" rx="16" ry="5" fill="#5b7185"/>
+    <ellipse cx="404" cy="636" rx="16" ry="5" fill="#5b7185"/>
+    <ellipse cx="372" cy="660" rx="16" ry="5" fill="#5b7185"/>
+    <ellipse cx="404" cy="660" rx="16" ry="5" fill="#5b7185"/>
+    <line x1="376" y1="640" x2="400" y2="656" stroke="#1a1a1a" stroke-width="3"/>
+    <line x1="400" y1="640" x2="376" y2="656" stroke="#1a1a1a" stroke-width="3"/>
+    <rect x="382" y="642" width="12" height="10" fill="#1a1a1a"/>
+    <circle cx="388" cy="624" r="4" fill="#a63a1e"/>
+    <path d="M 424 660 q 6 -8 2 -14 q 8 -2 6 -10" fill="none" stroke="#8a8a8a" stroke-width="2"/>
+  </g>
+  <text x="432" y="626" class="serif storyhead">Russia Fires 155</text>
+  <text x="432" y="652" class="serif storyhead">Drones at Ukraine</text>
+  <text x="432" y="678" class="serif storyhead">Overnight</text>
+  <text x="360" y="704" class="sans deck">110 are shot down, but strikes hit</text>
+  <text x="360" y="726" class="sans deck">27 sites and cut power in six</text>
+  <text x="360" y="748" class="sans deck">regions.</text>
+
+  <!-- story 3: Cloud One -->
+  <text x="686" y="598" class="sans kicker">UNITED STATES</text>
+  <g>
+    <ellipse cx="706" cy="648" rx="26" ry="16" fill="#7d94a8"/>
+    <ellipse cx="726" cy="640" rx="20" ry="14" fill="#7d94a8"/>
+    <ellipse cx="692" cy="640" rx="16" ry="12" fill="#7d94a8"/>
+    <rect x="690" y="648" width="52" height="12" fill="#7d94a8"/>
+    <polygon points="720,656 706,678 716,678 708,694 728,672 718,672" fill="#e8c25a" stroke="#a63a1e" stroke-width="1"/>
+  </g>
+  <text x="758" y="626" class="serif storyhead">Hackers Breach</text>
+  <text x="758" y="652" class="serif storyhead">US Air Force</text>
+  <text x="758" y="678" class="serif storyhead">Cloud One</text>
+  <text x="686" y="704" class="sans deck">The Air Force's flagship cloud</text>
+  <text x="686" y="726" class="sans deck">platform is breached; who did it</text>
+  <text x="686" y="748" class="sans deck">and what was taken are unknown.</text>
+
+  <line x1="34" y1="764" x2="990" y2="764" stroke="#1a1a1a" stroke-width="2"/>
+
+  <!-- row 2: two stories -->
+  <!-- story 4: OpenAI vs Apple -->
+  <text x="34" y="786" class="sans kicker">TECH</text>
+  <g>
+    <rect x="30" y="798" width="44" height="14" fill="#5b4a2a"/>
+    <rect x="47" y="812" width="10" height="28" fill="#8a6d3b"/>
+    <rect x="30" y="842" width="44" height="7" fill="#5b4a2a"/>
+  </g>
+  <text x="106" y="814" class="serif storyhead2">OpenAI Countersues Apple</text>
+  <text x="106" y="840" class="serif storyhead2">Over Trade Secrets</text>
+  <text x="34" y="866" class="sans deck2">OpenAI alleges theft and threats to suppliers; Apple's July lawsuit</text>
+  <text x="34" y="888" class="sans deck2">goes to trial in 2027.</text>
+
+  <!-- story 5: New Zealand -->
+  <text x="522" y="786" class="sans kicker">NEW ZEALAND</text>
+  <g>
+    <rect x="528" y="822" width="46" height="34" fill="#2f4a7a"/>
+    <rect x="528" y="814" width="46" height="8" fill="#1a1a1a"/>
+    <rect x="540" y="800" width="22" height="14" fill="#f7f2e7" stroke="#1a1a1a" stroke-width="1.5"/>
+    <polyline points="544,807 549,812 558,803" fill="none" stroke="#a63a1e" stroke-width="2.5"/>
+  </g>
+  <text x="594" y="814" class="serif storyhead2">New Zealand Vote Deadlocks;</text>
+  <text x="594" y="840" class="serif storyhead2">Newcomer Holds the Keys</text>
+  <text x="522" y="866" class="sans deck2">Luxon's coalition holds 65 of 130 seats, one short of a majority; the</text>
+  <text x="522" y="888" class="sans deck2">seven-seat Opportunity Party decides the government.</text>
+
+  <line x1="34" y1="904" x2="990" y2="904" stroke="#1a1a1a" stroke-width="2"/>
+
+  <!-- also that day -->
+  <text x="34" y="926" class="sans alsohead">ALSO THAT DAY</text>
+  <text x="34" y="948" class="sans alsoitem">• Kenya: cult leader Paul Mackenzie guilty of manslaughter for 123 Shakahola deaths.</text>
+  <text x="34" y="968" class="sans alsoitem">• Karachi: at least seven dead as rescuers dig on after a building collapse.</text>
+  <text x="34" y="988" class="sans alsoitem">• Spain votes on Sunday; conservatives lead the polls as the campaign closes.</text>
+  <text x="34" y="1008" class="sans alsoitem">• Thanksgiving storms cut power across the eastern United States.</text>
+</svg>
